@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.25.2](https://github.com/elanthia-online/lich-5/compare/v5.25.1...v5.25.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **all:** leave gem copies outside the Ruby runtime in place during repair ([#2524](https://github.com/elanthia-online/lich-5/issues/2524)) ([7c8d706](https://github.com/elanthia-online/lich-5/commit/7c8d70607cbaca0acff23cfaa40913fd70ad8f1b))
+* **dr:** check the bank balance after a deposit-all ([#2526](https://github.com/elanthia-online/lich-5/issues/2526)) ([7ed0593](https://github.com/elanthia-online/lich-5/commit/7ed059373bcb696f2c712234ab25fb222ca4b097))
+
 ## [5.25.1](https://github.com/elanthia-online/lich-5/compare/v5.25.0...v5.25.1) (2026-12-02)
 
 
